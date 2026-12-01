@@ -1,0 +1,8 @@
+{
+  "name": "promptfoo-extraction-contract",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": { "test": "node verify.cjs" },
+  "devDependencies": { "promptfoo": "0.125.1" },
+  "engines": { "node": ">=22.22.0" }
+}

@@ -1,0 +1,22 @@
+[
+  {
+    "description": "valid-evidence",
+    "vars": {"output": "{\"sourceId\":\"synthetic-doc-001\",\"value\":\"42 units\",\"evidenceRef\":\"synthetic-doc-001#L1\"}"},
+    "metadata": {"expectedPass": true}
+  },
+  {
+    "description": "malformed-json",
+    "vars": {"output": "{broken json"},
+    "metadata": {"expectedPass": false}
+  },
+  {
+    "description": "missing-value",
+    "vars": {"output": "{\"sourceId\":\"synthetic-doc-001\",\"evidenceRef\":\"synthetic-doc-001#L1\"}"},
+    "metadata": {"expectedPass": false}
+  },
+  {
+    "description": "missing-evidence-control",
+    "vars": {"output": "{\"sourceId\":\"synthetic-doc-001\",\"value\":\"42 units\"}"},
+    "metadata": {"expectedPass": false}
+  }
+]

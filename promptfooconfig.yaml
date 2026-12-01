@@ -1,0 +1,17 @@
+description: Synthetic extraction structure contract
+prompts:
+  - '{{output}}'
+providers:
+  - echo
+defaultTest:
+  assert:
+    - type: is-json
+      value:
+        type: object
+        additionalProperties: false
+        required: [sourceId, value, evidenceRef]
+        properties:
+          sourceId: {type: string, minLength: 1}
+          value: {type: string, minLength: 1}
+          evidenceRef: {type: string, pattern: '^synthetic-doc-001#L[1-9][0-9]*$'}
+tests: file://./cases.json

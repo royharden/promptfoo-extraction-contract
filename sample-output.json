@@ -1,0 +1,116 @@
+{
+  "promptfoo": "0.125.1",
+  "node": "v24.18.0",
+  "guardSelfTestBlocked": 9,
+  "positive": {
+    "exitCode": 0,
+    "rows": [
+      {
+        "case": "valid-evidence",
+        "pass": true,
+        "score": 1,
+        "reason": "All assertions passed",
+        "output": "{\"sourceId\":\"synthetic-doc-001\",\"value\":\"42 units\",\"evidenceRef\":\"synthetic-doc-001#L1\"}"
+      }
+    ],
+    "blockedAttempts": [
+      "net.Socket.connect",
+      "net.Socket.connect",
+      "fetch"
+    ]
+  },
+  "first": {
+    "exitCode": 100,
+    "rows": [
+      {
+        "case": "valid-evidence",
+        "pass": true,
+        "score": 1,
+        "reason": "All assertions passed",
+        "output": "{\"sourceId\":\"synthetic-doc-001\",\"value\":\"42 units\",\"evidenceRef\":\"synthetic-doc-001#L1\"}"
+      },
+      {
+        "case": "malformed-json",
+        "pass": false,
+        "score": 0,
+        "reason": "Expected output to be valid JSON",
+        "output": "{broken json"
+      },
+      {
+        "case": "missing-value",
+        "pass": false,
+        "score": 0,
+        "reason": "JSON does not conform to the provided schema. Errors: data must have required property 'value'",
+        "output": "{\"sourceId\":\"synthetic-doc-001\",\"evidenceRef\":\"synthetic-doc-001#L1\"}"
+      },
+      {
+        "case": "missing-evidence-control",
+        "pass": false,
+        "score": 0,
+        "reason": "JSON does not conform to the provided schema. Errors: data must have required property 'evidenceRef'",
+        "output": "{\"sourceId\":\"synthetic-doc-001\",\"value\":\"42 units\"}"
+      }
+    ],
+    "blockedAttempts": [
+      "net.Socket.connect",
+      "net.Socket.connect",
+      "fetch"
+    ]
+  },
+  "second": {
+    "exitCode": 100,
+    "rows": [
+      {
+        "case": "valid-evidence",
+        "pass": true,
+        "score": 1,
+        "reason": "All assertions passed",
+        "output": "{\"sourceId\":\"synthetic-doc-001\",\"value\":\"42 units\",\"evidenceRef\":\"synthetic-doc-001#L1\"}"
+      },
+      {
+        "case": "malformed-json",
+        "pass": false,
+        "score": 0,
+        "reason": "Expected output to be valid JSON",
+        "output": "{broken json"
+      },
+      {
+        "case": "missing-value",
+        "pass": false,
+        "score": 0,
+        "reason": "JSON does not conform to the provided schema. Errors: data must have required property 'value'",
+        "output": "{\"sourceId\":\"synthetic-doc-001\",\"evidenceRef\":\"synthetic-doc-001#L1\"}"
+      },
+      {
+        "case": "missing-evidence-control",
+        "pass": false,
+        "score": 0,
+        "reason": "JSON does not conform to the provided schema. Errors: data must have required property 'evidenceRef'",
+        "output": "{\"sourceId\":\"synthetic-doc-001\",\"value\":\"42 units\"}"
+      }
+    ],
+    "blockedAttempts": [
+      "net.Socket.connect",
+      "net.Socket.connect",
+      "fetch"
+    ]
+  },
+  "control": {
+    "exitCode": 0,
+    "rows": [
+      {
+        "case": "missing-evidence-control",
+        "pass": true,
+        "score": 1,
+        "reason": "All assertions passed",
+        "output": "{\"sourceId\":\"synthetic-doc-001\",\"value\":\"42 units\"}"
+      }
+    ],
+    "blockedAttempts": [
+      "net.Socket.connect",
+      "net.Socket.connect",
+      "fetch"
+    ]
+  },
+  "repeatable": true
+}
